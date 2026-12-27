@@ -1963,6 +1963,7 @@ void ClientGC::BuildMatchmakingHello(CMsgGCCStrike15_v2_MatchmakingGC2ClientHell
 
     // Do not set required_appid_version fields: archived clients interpret them as a minimum build
     // and show "Game update required" when the advertised version is newer than their own.
+    message.mutable_global_stats()->set_required_appid_version(1575);
     message.mutable_global_stats()->set_pricesheet_version(PriceSheetVersion);
     message.mutable_global_stats()->set_twitch_streams_version(2);
     message.mutable_global_stats()->set_active_tournament_eventid(20);
